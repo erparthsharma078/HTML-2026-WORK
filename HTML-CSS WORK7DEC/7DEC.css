@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Outer Green Box */
+.outer-box {
+    width: 600px;
+    height: 360px;
+    background-color: #2ecc17;
+    border: 3px solid #169c06;
+    border-radius: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Middle Blue Box */
+.middle-box {
+    width: 440px;
+    height: 220px;
+    background-color: #1ec8ed;
+    border: 3px solid #1328b8;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Inner Pink Box */
+.inner-box {
+    width: 300px;
+    height: 90px;
+    background-color: #cca2b6;
+    border: 3px solid #b55331;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #9e1427;
+    font-size: 20px;
+    font-weight: bold;
+}
